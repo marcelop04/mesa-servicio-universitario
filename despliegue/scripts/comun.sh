@@ -22,7 +22,7 @@ bloquear() {
 }
 
 activo() {
-    dc ps --status running --services "$1" | grep -Fxq "$1"
+    grep -Fxq "$1" < <(dc ps --status running --services "$1")
 }
 
 validar_configuracion() {

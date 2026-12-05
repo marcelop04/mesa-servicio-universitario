@@ -109,4 +109,18 @@
     <cve>CVE-2026-47834</cve>
   </suppress>
 
+  <!-- ===================== DOMPurify 3.4.17 incluido en Swagger UI 5.36.0 ===================== -->
+
+  <suppress until="2027-01-31Z">
+    <notes><![CDATA[
+      Al 04/12/2026 la última versión publicada de swagger-ui (5.36.0) aún incluye DOMPurify 3.4.17: no hay
+      WebJar corregido al que actualizar. Swagger UI solo muestra la especificación OpenAPI que genera la
+      propia aplicación (/api/v1/openapi), sin contenido aportado por usuarios. Retirar esta excepción en
+      cuanto swagger-ui publique una versión con DOMPurify corregido.
+    ]]></notes>
+    <packageUrl regex="true">^pkg:javascript/DOMPurify@3\.4\.17$</packageUrl>
+    <cve>CVE-2026-144292</cve>
+    <cve>CVE-2026-140391</cve>
+  </suppress>
+
 </suppressions>

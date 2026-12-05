@@ -32,7 +32,7 @@ done
 if command -v netfilter-persistent >/dev/null; then
     netfilter-persistent save
 fi
-if command -v ufw >/dev/null && ufw status | grep -q 'Status: active'; then
+if command -v ufw >/dev/null && grep -q 'Status: active' < <(ufw status); then
     ufw allow 80/tcp
     ufw allow 443/tcp
 fi
