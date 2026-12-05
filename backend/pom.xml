@@ -27,18 +27,18 @@
     <mysql.version>26.10.0</mysql.version>
     <tomcat.version>10.1.61</tomcat.version>
     <springdoc.version>2.10.0</springdoc.version>
-    <swagger-ui.version>5.34.1</swagger-ui.version>
+    <swagger-ui.version>5.36.0</swagger-ui.version>
     <!-- D2: logs JSON estructurados -->
     <logstash-logback.version>8.0</logstash-logback.version>
     <!-- D3: trazabilidad distribuida -->
-    <opentelemetry.version>1.43.0</opentelemetry.version>
+    <opentelemetry.version>1.68.0</opentelemetry.version>
     <!-- D3: versión de Kotlin corregida para CVE-2026-53914 (corregido a partir de 2.4.20) -->
     <kotlin.version>2.4.21</kotlin.version>
   </properties>
 
   <dependencyManagement>
     <dependencies>
-      <!-- 5.34.1 incluye DOMPurify 3.4.17; 5.34.0 de springdoc aún contiene 3.4.16. -->
+      <!-- Versión de swagger-ui más reciente que la de springdoc, por los CVE de su DOMPurify incluido. -->
       <dependency>
         <groupId>org.webjars</groupId>
         <artifactId>swagger-ui</artifactId>
